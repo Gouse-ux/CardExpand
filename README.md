@@ -6,7 +6,7 @@ When a user clicks on a card, it **expands smoothly** to reveal the title, while
 ---
 
 ## 📸 Demo
-👉 [Live Demo Link](#) *(Add your GitHub Pages / Netlify / Vercel link here once deployed)*
+👉 https://gouse-ux.github.io/CardExpand/
 
 ---
 
